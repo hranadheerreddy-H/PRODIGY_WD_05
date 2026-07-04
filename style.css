@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #4facfe;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #2196f3;
+}
+
+#weather img {
+    width: 100px;
+    margin: 10px 0;
+}
+
+#weather p {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #444;
+}
+#weather {
+    margin-top: 20px;
+}
+
+#cityName {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#temperature {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2196f3;
+}
+
+#description,
+#humidity,
+#wind {
+    margin-top: 10px;
+    font-size: 18px;
+}
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #temperature {
+        font-size: 24px;
+    }
+
+    #description,
+    #humidity,
+    #wind {
+        font-size: 16px;
+    }
+
+    #weather img {
+        width: 80px;
+    }
+
+}
